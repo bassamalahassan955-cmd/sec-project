@@ -1,0 +1,126 @@
+nav{
+    background-color: rgb(236, 247, 255);
+}
+body{
+    background-color: rgb(236, 247, 255);
+}
+.navv{
+    gap: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+header{
+    background-color: rgb(137, 174, 173);
+    height: auto;
+    text-align: center;
+}
+img{
+    width: 200px;
+}
+h2{
+    text-align: center;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+.btn1{
+    margin: auto;
+}
+#btn2{
+    margin: auto;
+}
+section{
+    text-align: center;
+    background-color: rgb(236, 247, 255);
+}
+main{
+    text-align: center;
+    background-color: rgb(137, 174, 173);
+}
+.going-out{
+    display: grid;
+    /* grid-template-columns: repeat(4,1fr); */
+    gap: 10px;
+    text-align: center;
+}
+#going-out{
+    background-color: rgb(236, 247, 255);
+}
+#btn2{
+    display: flex;
+    align-items: center;
+    align-self: center;
+    align-content: center;
+}
+#home-clothes{
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+}
+.btn4{
+    margin: auto;
+}
+#home{
+    display: grid;
+    justify-content: center;
+    height: auto;
+    text-align: center;
+    background-color: rgb(137, 174, 173);
+}
+#btn6{
+    display: block;
+    margin: auto;
+}
+.most{
+    display: flex;
+    gap: 20px;
+}
+article{
+    background-color: rgb(236, 247, 255);
+    padding-bottom: 10px;
+}
+.btn7{
+    display: block;
+    margin: auto;
+}
+.b{
+    text-align: center;
+}
+aside{
+    background-color: rgb(137, 174, 173);
+
+}
+.contact-us{
+    display: flex;
+    justify-content: space-around;
+}
+form{
+    justify-content: space-between;
+    height: 400px;
+    gap: 500px;
+}
+input{
+    width: 300px;
+}
+.img1{
+    width: 550px;
+    height: 400px;
+}
+form p{
+    color: red;
+}
+@media(max-width:375px){
+    aside{
+        display: block;
+        width: fit-content;
+        text-align: center;
+    }
+    .contact-us{
+        display: block;
+    }
+    .img1{
+        width: 350px;
+    }
+}

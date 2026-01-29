@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAMSA</title>
+    <link rel="stylesheet" href="./bootstrap files/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- create nav of website -->
+    <nav class="d-flex justify-content-around navbar-expand navbar navbar-collapse flex-wrap">
+        <h1 class="navbar-brand">LAMSA</h1>
+        <div class="d-flex navv mt-3 flex-wrap">
+            <a href="#" class="nav-link text-dark text-capitalize">home</a>
+            <a href="#going" class="nav-link text-dark text-capitalize">going-out clothes</a>
+            <a href="#homeclothes" class="nav-link text-dark text-capitalize">home clothes</a>
+            <a href="#page4" class="nav-link text-dark text-capitalize">most purchased</a>
+            <a href="#contact" class="nav-link text-dark text-capitalize">contact us</a>
+        </div>
+    </nav>
+    <header class="py-5">
+        <h1 class="justify-content-center text-capitalize">shop the latest trends</h1>
+        <p class="justify-content-center text-capitalize">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nulla minima a velit illum.</p>
+        <button class="btn btn-dark justify-content-center">shop now</button>
+        <div class="py-5">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM (2).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.53 PM.jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM.jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.54 PM (5).jpeg" alt="" height="265px">
+        </div>
+    </header>
+    <section class="pt-5 pb-5 flex-wrap col-sm-12 col-md-12" id="Going">
+        <h2 class="pt-5 pb-5 text-capitalize PB-5">going-out clothes</h2>
+        <div class="d-flex flex-wrap justify-content-around gap-4 pb-5">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM (5).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.56 PM (6).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.56 PM.jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.55 PM (7).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM (3).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM (3).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM (6).jpeg" alt="">
+        </div>
+        <button class="btn btn-dark btn1" id="btn1" onclick="display()">learn more</button>
+    </section>
+    <div id="going-out" class="flex-wrap col-sm-12 col-md-12">
+        <h2 class="text-capitalize mt-5 pt-5">going-out clothes</h2>
+        <div class="going-out mt-5 pt-5 pb-5 mb-5 d-flex flex-wrap text-center">
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM (5).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.56 PM (6).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.56 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.55 PM (7).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM (3).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM (3).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM (6).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM (1).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM (2).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM (3).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM (4).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM (5).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM (6).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM (5).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.56 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.56 PM (6).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        </div>
+        <button class="bt btn-dark mb-5" id="btn2" onclick="undisable()">Less Than</button>
+    </div>
+    <main class="pt-5 pb-5 flex-wrap col-sm-12 col-md-12" id="homeclothes">
+        <h2>home clothes</h2>
+        <div class="mt-5 pt-5 flex-wrap" id="home-clothes">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM (1).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM (2).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM (3).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM.jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM (1).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM (2).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM (3).jpeg" alt="">
+        </div>
+        <button class="btn btn-dark text-capitalize mt-5 mb-5 btn4" id="btn5" onclick="show()">show more</button>
+    </main>
+    <div id="home" class="flex-wrap col-sm-12 col-md-12">
+        <h2 class="text-capitalize mt-5 pt-5">Home Clothes</h2>
+        <div class="going-out mt-5 pt-5 d-flex flex-wrap">
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM (1).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM (2).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM (3).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM (1).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM (2).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM (3).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.53 PM (1).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.53 PM (2).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.53 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.54 PM (1).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.54 PM (2).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.54 PM (3).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.54 PM (4).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.54 PM (5).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.54 PM (6).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.54 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.55 PM (1).jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5 mb-5">Add To Card</button>
+            <button class="btn btn-info mt-5 mb-5">Done</button>
+        </div>
+        <div>
+            <img src="WhatsApp Image 2026-01-28 at 3.13.53 PM.jpeg" alt="">
+            <h4>price: <span class="text-info">1500$</span> <span style="text-decoration: line-through;" class="text-secondary"> 2200$</span></h4>
+            <button class="btn btn-dark mt-5">Add To Card</button>
+            <button class="btn btn-info mt-5">Done</button>
+        </div>
+        </div>
+        <button class="btn btn-dark" id="btn6" onclick="unshow()">Less Than</button>
+    </div>
+    <article class="flex-wrap col-md-12 col-sm-12" id="page4">
+        <h2 class="pt-5 pb-5">Most Purchased</h2>
+        <div class="d-flex flex-wrap col-md-12 col-sm-12 most pb-5">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM (5).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.56 PM (6).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.56 PM.jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.55 PM (7).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM (3).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM (3).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.58 PM (6).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM (1).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM (2).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM (3).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.48 PM.jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM (1).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM (2).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.49 PM (3).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.59 PM (6).jpeg" alt="">
+            <img src="WhatsApp Image 2026-01-28 at 3.13.53 PM.jpeg" alt="">
+        </div>
+        <button class="btn btn-dark btn7">Trending</button>
+    </article>
+    <aside class="pt-5 mt-5 pb-5" id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-us mt-5 pt-5">
+            <form>
+                <div>
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname" placeholder="Enter Your Name"><br>
+                    <p id="nameerror"></p>
+                </div>
+                <div>
+                    <label for="email">Email:</label><br>
+                    <input type="text" id="email" placeholder="Enter Your Email"><br>
+                    <p id="emailerror"></p>
+                </div>
+                <div>
+                    <label for="country">Country:</label><br>
+                    <input type="text" id="country" placeholder="Enter Your Country"><br>
+                    <p id="countryerror"></p>
+                </div>    
+                <button type="button" class="btn btn-dark mt-5" onclick="validation()">Send</button>
+            </form>
+            <img src="map.png" class="img1">
+        </div>
+    </aside>
+    <footer class="bg-dark">
+        <p class="text-white text-center h-25 text-capitalize">&copy; this page designed by bassmala hassan</p>
+    </footer>
+    <script src="./bootstrap files/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
